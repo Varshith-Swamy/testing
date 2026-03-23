@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        .container {
+            position: relative;
+            height: 80vh;
+            width: 80vw;
+            background-color: blue;
+        }
+        .box {
+            height: 121px;
+            width: 121px;
+            background-color: red;
+            border-radius: 70px;
+            position: absolute;
+            bottom: 0;
+            left: 0; 
+            animation: moveX 3s linear infinite, moveY 1s ease-out infinite alternate;
+            /* animation: animateX 3s linear infinite,animateY 1s ease-out infinite alternate; */
+
+        }
+
+        /* @keyframes animateX {
+            from{
+                left: 0;
+            }
+            to{
+                left: 100%;
+            }
+        }
+
+        @keyframes animateY {
+           from{
+                bottom: 0;
+            }
+            to{
+                bottom: 100% ;
+            }
+        } */
+        
+        @keyframes moveY {
+            /* 0% {
+                bottom: 0;
+            }
+            10% {
+                bottom: 60vh;
+            }
+            20% {
+                bottom: 0;
+            }
+            30% {
+                bottom: 60vh;
+            }
+            40% {
+                bottom: 0;
+            }
+            50% {
+                bottom: 60vh;
+            }
+            60% {
+                bottom: 0;
+            }
+            70% {
+                bottom: 60vh;
+            }
+            80% {
+                bottom: 0;
+            }
+            90% {
+                bottom: 60vh;
+            }
+            100% {
+                bottom: 0;
+            } */
+            from {
+                bottom: 0;
+            }
+            to {
+                bottom: 100%;
+            }
+        }
+        
+        @keyframes moveX {
+            from {
+                left: 0;
+                /* top: 0; */
+            }
+            to {
+                left: 100%;
+                /* top: 80vh; */
+            }
+            /* 0% {
+                left: 0;
+                top: 0;
+            }
+            25% {
+                left: 80vw;
+                top: 0;
+            } */
+            /* 50% {
+                left: 80vw;
+                top: 80vh;
+            }
+            75% {
+                left: 0;
+                top: 80vh;
+            }
+            100% {
+                left: 0;
+                top: 0;
+            } */
+        }
+ 
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="box">
+        </div>
+    </div>
+    <!-- 
+   
+     -->
+</body>
+
+</html>
